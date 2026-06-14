@@ -1,0 +1,6 @@
+{
+  "name": "Job Board Platform",
+  "description": "A comprehensive full-stack recruitment and job search portal featuring role-based dashboards, JWT authentication, job postings, candidate tracking, and real-time analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

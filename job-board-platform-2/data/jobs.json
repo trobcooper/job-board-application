@@ -1,0 +1,79 @@
+[
+  {
+    "_id": "job_1",
+    "title": "Senior React Developer",
+    "company": "Vercel Inc.",
+    "description": "Join the Next.js team to build high-performance web applications. You will be responsible for creating accessible React components, improving runtime metrics, and collaborating with design systems experts.",
+    "location": "Remote, US",
+    "salary": "$130,000 - $160,000",
+    "skillsRequired": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Performance"
+    ],
+    "experienceRequired": "3+ Years",
+    "category": "Frontend",
+    "recruiterId": "user_recruiter_1",
+    "createdDate": "2026-06-10T10:00:00.000Z"
+  },
+  {
+    "_id": "job_2",
+    "title": "Backend Node.js Architect",
+    "company": "Supabase Corp",
+    "description": "Architect scalable PostgreSQL and Express API endpoints. Write clean code, maintain high coverage testing suite, design real-time synchronization pipelines with WebSocket backends.",
+    "location": "Singapore / Hybrid",
+    "salary": "$110,000 - $140,000",
+    "skillsRequired": [
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "Redis",
+      "Docker"
+    ],
+    "experienceRequired": "5+ Years",
+    "category": "Backend",
+    "recruiterId": "user_recruiter_1",
+    "createdDate": "2026-06-11T14:30:00.000Z"
+  },
+  {
+    "_id": "job_3",
+    "title": "Junior Frontend Developer",
+    "company": "Innovate Labs",
+    "description": "Excellent entry point for a budding developer! Help translate Figma design files to clean semantic and responsive Tailwind code. Pair-program with senior engineer leads.",
+    "location": "Austin, TX",
+    "salary": "$60,000 - $80,000",
+    "skillsRequired": [
+      "React",
+      "JavaScript",
+      "Tailwind CSS",
+      "CSS",
+      "Git"
+    ],
+    "experienceRequired": "0-2 Years",
+    "category": "Frontend",
+    "recruiterId": "user_recruiter_1",
+    "createdDate": "2026-06-12T08:00:00.000Z"
+  },
+  {
+    "_id": "job_4",
+    "title": "Lead AI Engineer (LLMs & Vision)",
+    "company": "NeuralFlow AI",
+    "description": "Deploy generative AI models to production. Fine-tune open source LLMs (Llama, Gemma) and vision transformers, build reliable pipeline guards, configure retrieval-augmented-generation (RAG) vector databases, and scale heavy training or serving clusters.",
+    "location": "Remote, US / Hybrid",
+    "salary": "$160,000 - $210,000",
+    "skillsRequired": [
+      "Python",
+      "PyTorch",
+      "Gemma",
+      "Transformers",
+      "RAG",
+      "Vector DBs"
+    ],
+    "experienceRequired": "5+ Years",
+    "category": "AI/ML",
+    "recruiterId": "user_recruiter_1",
+    "createdDate": "2026-06-12T09:00:00.000Z"
+  }
+]
